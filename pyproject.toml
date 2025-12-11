@@ -1,0 +1,15 @@
+[project]
+name = "my-rag-plm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.124.2",
+    "ipykernel>=7.1.0",
+    "starlette>=0.50.0",
+    "unstructured>=0.18.21",
+    "unstructured-inference>=1.1.2",
+    "uvicorn>=0.38.0",
+]
