@@ -1,0 +1,2 @@
+timestamp,query,latency_ms,tokens_prompt,tokens_completion,recall_at_k,hit_rate,mrr,context_relevance,context_completeness,context_redundancy,answer_relevance,answer_correctness,answer_completeness,faithfulness,hallucination_score,overall_usefulness
+2025-12-14T12:55:29.653291,fetch me ramesh data,1005,465,91,0.0,0.0,0.0,0.0,0.0,0.0,0.9,0.9,0.8,0.2,0.8,0.8
